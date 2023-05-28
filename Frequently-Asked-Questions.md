@@ -39,3 +39,6 @@ I’m so sorry about this, but my repository only patches apps from “scripts�
 ### Q: There apps is safe to daily use?
 
 Yes, it’s safe because my code is 100% open-source and uses GitHub Actions to patch apps. The apk files used for patching are downloaded from the trusted site “APKMirror”.
+
+----
+Images hosted by [Imgur](https://imgur.com/a/45Cc9hv)
