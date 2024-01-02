@@ -31,7 +31,7 @@ Click "I understand my workflows, go ahead and enable them"
 ![Click "I understand my workflows, go ahead and enable them"](https://i.imgur.com/OjI1Pxa.png)
 
 Follow these steps to run the workflow for patching MicroG!
-![](https://i.imgur.com/VFECO6q.png)
+![](https://i.imgur.com/UR7JmeG.png)
 
 ---
 
